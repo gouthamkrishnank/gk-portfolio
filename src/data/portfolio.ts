@@ -1,3 +1,7 @@
+import medicineReminderImg from '../assets/images/project_medicine_reminder_1797694955413.jpg';
+import motorMaintenanceImg from '../assets/images/project_motor_maintenance_1797694955248.jpg';
+import portfolioWebsiteImg from '../assets/images/project_portfolio_website_1797694954902.jpg';
+
 export type SkillCategory = 'Programming' | 'Hardware & PCB' | 'Simulation & Tools';
 
 export interface SkillItem {
@@ -212,7 +216,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     technologies: ['Embedded C', 'Microcontroller', 'PCB Design', 'Embedded Tools'],
     visualKey: 'medicine-reminder',
-    image: '/src/assets/images/project_medicine_reminder_1797694955413.jpg',
+    image: medicineReminderImg,
     imageAlt: 'Sleek matte-black smart embedded medicine reminder box with glowing blue edge on dark slate',
     githubUrl: 'https://github.com/gouthamkrishnank',
     liveDemoUrl: '#contact',
@@ -233,7 +237,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     technologies: ['Python', 'MATLAB', 'Simulink', 'Semiconductor', 'Embedded Tools'],
     visualKey: 'motor-maintenance',
-    image: '/src/assets/images/project_motor_maintenance_1797694955248.jpg',
+    image: motorMaintenanceImg,
     imageAlt: 'Electric motor stator and rotor assembly with gleaming copper windings under violet rim light',
     githubUrl: 'https://github.com/gouthamkrishnank',
     liveDemoUrl: '#contact',
@@ -254,7 +258,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Git & GitHub'],
     visualKey: 'portfolio-website',
-    image: '/src/assets/images/project_portfolio_website_1797694954902.jpg',
+    image: portfolioWebsiteImg,
     imageAlt: 'Matte-black aluminum laptop glowing with royal-blue and violet abstract web layout on dark desk',
     githubUrl: 'https://github.com/gouthamkrishnank',
     liveDemoUrl: '#home',

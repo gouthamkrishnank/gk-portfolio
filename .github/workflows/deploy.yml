@@ -33,6 +33,13 @@ jobs:
       - name: Build site
         run: npm run build
 
+      - name: Verify build output
+        run: |
+          test -f dist/index.html
+          test -f dist/.nojekyll
+          grep -q '/gk-portfolio/assets/' dist/index.html
+          ! grep -q '/src/main.tsx' dist/index.html
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
